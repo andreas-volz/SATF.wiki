@@ -1,0 +1,1 @@
+Edit the Architecture diagrams in [draw.io](https://app.diagrams.net/?mode=github#Handreas-volz%2FSATF%2Fmain%2Fdoc%2FSATF_Architecture.drawio#%7B%22pageId%22%3A%22i5X7nD4ilccfSGaLHs9z%22%7D) (works only for project owner!)
